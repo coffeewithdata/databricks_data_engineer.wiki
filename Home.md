@@ -13,6 +13,8 @@ Node book support python,scala,sql and R
 Course notes : 
   https://github.com/databricks-academy/data-engineering-with-databricks-english 
 
+Databrciks workspace  can be configured with  git.  
+
 
 
 
