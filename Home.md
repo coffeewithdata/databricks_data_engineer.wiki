@@ -38,6 +38,10 @@ Assert statement can be used for checking table/column availability in the delta
 
 Small file can be merged in deltalake with optimize command 
 
+describe history table will provided complete history changes ddl in a table
+
+It support common table expression 
+
 
 
 
