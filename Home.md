@@ -1,7 +1,7 @@
 databricks data engineer certification
 
 
-# Overview :
+## Overview :
 
 Deltalake is used to build the Lakehouse 
 Lakehouse can be used as data warehouse and also for data science 
@@ -18,7 +18,11 @@ Git:
 Databrciks workspace  can be configured with  git.   Node book in workspace can be pushed to github for maintaining  versions
 
 
+One nodebook content can be imported to another node book by running run ./nodebook2import
 
 
+
+
+## Delta Lake
 
 
