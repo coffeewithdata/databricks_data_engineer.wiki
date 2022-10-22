@@ -43,5 +43,6 @@ describe history table will provided complete history changes ddl in a table
 It support common table expression 
 
 
+view vs temp view vs global temp view 
 
 
