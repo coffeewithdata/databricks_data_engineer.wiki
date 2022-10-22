@@ -45,4 +45,8 @@ It support common table expression
 
 view vs temp view vs global temp view 
 
+Temp view can't be accessed in other session or other notebook
+
+global temp table available till server re-start and it can be accessed in all the session/notebook
+
 
