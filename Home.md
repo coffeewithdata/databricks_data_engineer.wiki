@@ -25,4 +25,19 @@ One nodebook content can be imported to another node book by running run ./nodeb
 
 ## Delta Lake
 
+Delta Lake is the optimized storage layer that provides the foundation for storing data and tables in the Databricks Lakehouse Platform. Delta Lake is open source software that extends Parquet data files with a file-based transaction log for ACID transactions and scalable metadata handling.
+
+Its is optimized for cloud storage
+
+It support ACID in cloud storage
+
+It support insert,update,delete,create and merge statement
+
+
+Assert statement can be used for checking table/column availability in the delta lake
+
+Small file can be merged in deltalake with optimize command 
+
+
+
 
