@@ -50,3 +50,27 @@ Temp view can't be accessed in other session or other notebook
 global temp table available till server re-start and it can be accessed in all the session/notebook
 
 
+select * from json.'path/to/json/file/*'
+
+after from fileformat need to be provided to read the specific file type.
+
+
+Describe extended|detail <table_name> can be used to get complete table property
+
+
+Deep clone vs shallow clone 
+
+create table emp_clone deep clone emp. this   It will complete data, medta data from emp to emp_clone
+
+creata table emp_clone shallow clone emp.  this will be quick and it will not copy complete data, insted it will copy only trnsaction log.
+
+Both ooption will update the data in new table only and not on orginal table.
+
+
+
+
+
+
+
+
+
