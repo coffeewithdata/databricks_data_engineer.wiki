@@ -31,7 +31,8 @@ Its is optimized for cloud storage
 
 It support ACID in cloud storage
 
-It support insert,update,delete,create and merge statement
+It support 
+     `insert,update,delete,create and merge statement`
 
 
 Assert statement can be used for checking table/column availability in the delta lake
@@ -50,7 +51,7 @@ Temp view can't be accessed in other session or other notebook
 global temp table available till server re-start and it can be accessed in all the session/notebook
 
 
-select * from json.'path/to/json/file/*'
+   `select * from json.'path/to/json/file/*'`
 
 after from fileformat need to be provided to read the specific file type.
 
