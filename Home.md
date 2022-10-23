@@ -65,7 +65,15 @@ create table emp_clone deep clone emp. this   It will complete data, medta data 
 
 creata table emp_clone shallow clone emp.  this will be quick and it will not copy complete data, insted it will copy only trnsaction log.
 
-Both ooption will update the data in new table only and not on orginal table.
+Both option will update the data in new table only and not on original table.
+
+Count_if will the value based on the condition, example take non-null value in a column.
+
+
+Array function ; explore,colect_set,pivot
+
+
+
 
 
 
