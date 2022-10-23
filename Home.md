@@ -70,7 +70,20 @@ Both option will update the data in new table only and not on original table.
 Count_if will the value based on the condition, example take non-null value in a column.
 
 
-Array function ; explore,colect_set,pivot
+Array function ; explore,colect_set,[pivot](https://github.com/databricks-academy/data-engineering-with-databricks-english/blob/published/04%20-%20ETL%20with%20Spark%20SQL/DE%204.7%20-%20Advanced%20SQL%20Transformations.sql)
+
+
+## Python for spark SQL
+
+
+spark.sql is used for executing the query and display used for show the data
+
+
+## Incremental Data Processing
+
+
+
+
 
 
 
