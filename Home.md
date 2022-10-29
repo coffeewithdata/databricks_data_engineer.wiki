@@ -82,7 +82,18 @@ spark.sql is used for executing the query and display used for show the data
 ## Incremental Data Processing
 
 
+Incremental data from cloud storage can be loaded to delta lake with **AUTO loader**. .  This internally use spark structured streaming to load the streaming incremental data. 
 
+streaming can be triggered on specific time or  always can be run
+
+## Multi-Hop Arch in Lakehouse
+
+
+Data quality :  Bronze, silver, and gold
+
+Bronze - is just raw data 
+Silver 0 processed and cleaned ETL data
+Gold - its processed BI like data set and reporting can use it
 
 
 
