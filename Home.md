@@ -95,6 +95,10 @@ Bronze - is just raw data
 Silver 0 processed and cleaned ETL data
 Gold - its processed BI like data set and reporting can use it
 
+Real time data warehouse can be build with delta lake 
+
+Unity catalog can be used for provide necessary permission to cloud resources 
+
 
 
 
